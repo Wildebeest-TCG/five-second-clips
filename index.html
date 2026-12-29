@@ -101,6 +101,8 @@ li{background:var(--card);border-radius:18px;padding:14px}
 #debug details{border:0;padding:0}#debug summary{min-height:44px;padding:10px 0 0;font-size:15px}#debug ol{list-style:decimal;margin:4px 0 0;padding-left:26px;gap:4px;max-height:30vh;overflow-y:auto}#debug li{background:none;border-radius:0;padding:0;font-size:15px}#debug li span{margin-left:8px}#debug :focus-visible{outline-color:var(--bg)}
 .dbg{margin-top:10px;overflow-wrap:anywhere}.dbg b{margin-right:4px;font-weight:800}.note2{font-size:14px;margin-top:12px}#archive{margin-top:16px;border-color:var(--line)}#archive>p{font-size:14px}#alist .acts{margin-top:12px}#alist li{border:2px solid var(--line)}
 #dbg{justify-self:center}
+#guide{display:flex;align-items:center;gap:16px;margin-top:10px;padding:18px;border-radius:18px;background:light-dark(#12323f,#cfe5f2);color:light-dark(#fff,#12323f);line-height:1.4;text-decoration:none}
+#guide b{display:block;font-size:20px;font-weight:800;line-height:1.2;margin-bottom:4px;text-decoration:underline;text-underline-offset:4px}#guide small{display:block;font-size:14px;margin-top:4px}#guide svg{width:44px;flex:none;fill:none;stroke:light-dark(#6fc0f0,#1b6fa8);stroke-width:4;stroke-linecap:round}
 </style>
 </head>
 <body>
@@ -161,6 +163,10 @@ li{background:var(--card);border-radius:18px;padding:14px}
     <div id="fbar" class="acts"><button id="fresh" type="button">Refresh</button><button id="leave" type="button">Leave</button></div>
   </details>
   <button id="dbg" type="button" class="small" hidden></button>
+  <a id="guide" href="https://wildebeest-tcg.github.io/irrigation-guide/" target="_blank" rel="noopener">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 13q4-5 8 0t8 0 8 0 8 0M4 21q4-5 8 0t8 0 8 0 8 0M4 29q4-5 8 0t8 0 8 0 8 0"/></svg>
+    <span><b>Playing with Irrigation?</b> Open the helper for rules, turns and harvests. <small>Opens in a new tab</small></span>
+  </a>
 </main>
 <dialog id="welcome" aria-labelledby="wtitle"></dialog>
 <div id="toast" role="status" hidden><span></span><button type="button">Undo</button></div>
